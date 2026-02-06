@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>StreamFlix – Streaming UI Clone</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <h1 class="logo">STREAMFLIX</h1>
+
+    <ul class="nav-links">
+      <li>Home</li>
+      <li>Shows</li>
+      <li>Movies</li>
+      <li>Popular</li>
+    </ul>
+
+    <div class="nav-right">
+      <input type="text" class="search-bar" placeholder="Search" />
+      <a href="#loginModal" class="login-btn">Demo Login</a>
+      <a href="#signupModal" class="signup-btn">Demo Sign Up</a>
+
+      <div class="profile">
+        <img src="https://i.pravatar.cc/40" alt="profile" />
+        <ul class="dropdown">
+          <li>Profile</li>
+          <li>Settings</li>
+          <li>Logout</li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <header class="hero">
+    <div class="hero-content">
+      <h2>Mystery World</h2>
+      <p>Explore thrilling stories from around the globe.</p>
+      <div class="hero-buttons">
+        <button class="btn play">▶ Play</button>
+        <button class="btn info">ℹ More Info</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Movie Sections -->
+  <section class="row">
+    <h3>Trending Now</h3>
+    <div class="movie-row">
+      <div class="movie-card">
+        <img src="https://images.unsplash.com/photo-1635593083614-a2bac25c2ddb?w=600" />
+        <div class="overlay">
+          <h4>Action Blast</h4>
+          <p>⭐ 8.2 | Action</p>
+        </div>
+      </div>
+
+      <div class="movie-card">
+        <img src="https://images.unsplash.com/photo-1563905463861-7d77975b3a44?w=600" />
+        <div class="overlay">
+          <h4>Dark Fear</h4>
+          <p>⭐ 7.9 | Horror</p>
+        </div>
+      </div>
+
+      <div class="movie-card">
+        <img src="https://images.unsplash.com/photo-1607335614551-3062bf90f30e?w=600" />
+        <div class="overlay">
+          <h4>Alien Code</h4>
+          <p>⭐ 8.4 | Sci-Fi</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="row faq">
+    <h3>Frequently Asked Questions</h3>
+
+    <div class="faq-item">
+      <h4>What is StreamFlix?</h4>
+      <p>StreamFlix is a UI practice project showcasing a modern streaming platform design.</p>
+    </div>
+
+    <div class="faq-item">
+      <h4>Is this a real service?</h4>
+      <p>No. This project is created only for learning HTML and CSS.</p>
+    </div>
+
+    <div class="faq-item">
+      <h4>Does this collect data?</h4>
+      <p>No. There is no backend or data storage.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-grid">
+      <p>About</p>
+      <p>Help</p>
+      <p>Careers</p>
+      <p>Privacy</p>
+      <p>Terms</p>
+      <p>Contact</p>
+    </div>
+
+    <p class="copy">
+      © 2026 StreamFlix UI Clone — Educational Project. Not affiliated with any real brand.
+    </p>
+  </footer>
+
+  <!-- Login Modal -->
+  <div id="loginModal" class="modal">
+    <div class="modal-box">
+      <a href="#" class="close">×</a>
+      <h2>Demo Login</h2>
+      <input type="email" placeholder="Email" />
+      <input type="password" placeholder="Password" />
+      <button class="modal-btn">Login</button>
+    </div>
+  </div>
+
+  <!-- Signup Modal -->
+  <div id="signupModal" class="modal">
+    <div class="modal-box">
+      <a href="#" class="close">×</a>
+      <h2>Demo Sign Up</h2>
+      <input type="text" placeholder="Name" />
+      <input type="email" placeholder="Email" />
+      <input type="password" placeholder="Password" />
+      <button class="modal-btn">Create Account</button>
+    </div>
+  </div>
+
+</body>
+</html>
